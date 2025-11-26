@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- Q1. Maxay ku kala duwan yihiin var, let, iyo const?
+
+Answer: Var is the first one and old and programmers don't use it becouse it is not realible.
+        let is reusable one. You can reuse it as much as you want.
+        const is the oppiside you can olny use once.
+Q2. Ku sheeg 5 data types oo jira JavaScript.
+Answer: strings
+        integer
+        Boolean
+        Double
+        Array
+Q3. Waa maxay array? Tusaale ku qor.
+Answer: Array is a list that can be entered alot numbers & strings
+
+Q4. Sharax waxa uu yahay if else statement.
+Answer: is boolean sratement that is ether true or false 
+
+Q5. Maxaa lagu sameeyaa switch case?
+Answer: it gives number of choices that can be displyed like months and and days and so on.
+
+ -->
+
+    <script>
+        // Q6. Samee variable let age = 22. Haddii age ka weyn yahay 18, soo saar 'Adult'. Haddii kale 'Minor'.
+
+        let age = 22;
+        if (age>18){
+            console.log("Adult")
+        } else {
+            console.log("Minor")
+        }
+
+
+        // Q7. Samee array magacyada ardayda: Ali, Amina, Khalid. 
+
+        let names= ['Ali', 'Amina', 'Khalid']
+        console.log(names)
+
+        // Q8. Isticmaal arithmetic si aad u xisaabiso: 10+5, 10-3, 4*2, 20/5.
+
+        let number1 = 10;
+        let number2 = 5;
+        console.log(number1 + number2)
+
+
+        let number3 = 10;
+        let number4 = 3;
+        console.log(number3 - number4)
+
+
+        let number5 = 4;
+        let number6 = 2;
+        console.log(number5 * number6)
+
+
+        let number7 = 20;
+        let number8 = 5;
+        console.log(number5 / number6)
+
+
+
+        // Q9. Ku qor switch-case todobaadyada: 1=Monday, 2=Tuesday, Default=Unknown day.
+
+        let days = Number(prompt(' Enter the wich day you want!'))
+        switch (days) {
+            case 1:
+                console.log('Monday')
+                break
+            case 2:
+                console.log('Tuesday')
+                break
+            case 3:
+                console.log('Wednsday')
+                break
+            case 4:
+                console.log('Friday')
+                break
+            case 5:
+                console.log('Thrisday')
+                break
+            case 6:
+                console.log('Saturday')
+                break
+            case 7:
+                console.log('Sunday')
+                break
+            default:
+                console.log('Ivalid')
+        }
+
+
+        // Q10. Haddii score >= 50, soo saar 'Pass', haddii kale 'Fail'.
+
+        let score = number(prompt(' Enter your scores: '))
+        if (score >50){
+            console.log('You pass')
+        } else {
+            console.log('You Fail!')
+        }
+
+
+        // Q11. IF Statement – Payment Status
+        //     Waxaa lagu siiyay variable status.
+        //     Qor IF/ELSE IF code soo saaraya fariin ku xiran status-ka:
+        //     •	Haddii status === "completed" → Your payment has been received
+        //     •	Haddii status === "pending" → Payment is processing… please wait
+        //     •	Haddii status === "failed" → Payment failed. Try again
+
+        let status = prompt(' Enter your stuts!')
+
+        if (status === 'Completed'){
+            console.log('Your payment has been received')
+        } else if (status  === "pending"){
+            console.log('Payment is processing… please wait')
+        } else if (status === "failed"){
+            console.log('Payment failed. Try again')
+        } else {
+            console.log('Unknown payment status')
+        }
+
+        let var1 = Number(prompt('Enter Number 1'))
+        let var2 = Number(prompt('Enter Number 2'))
+
+        console.log(var1 == var2)
+
+        console.log(var1 != var2)
+
+        console.log(var1 === var2)
+
+        console.log(var1 !== var2)
+
+        console.log(var1 > var2)
+
+        console.log(var1 < var2)
+
+        console.log(var1 <= var2)
+
+        console.log(var1 >= var2)
+        
+    </script>
+
+</body>
+</html>
